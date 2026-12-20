@@ -1,0 +1,49 @@
+{
+  "players": [],
+  "matches": [
+    {
+      "group": "A",
+      "round": 1,
+      "index": 0,
+      "players": [
+        "待抽签",
+        "待抽签"
+      ],
+      "status": "未开始",
+      "youtubeId": ""
+    },
+    {
+      "group": "B",
+      "round": 1,
+      "index": 1,
+      "players": [
+        "待抽签",
+        "待抽签"
+      ],
+      "status": "未开始",
+      "youtubeId": ""
+    },
+    {
+      "group": "C",
+      "round": 1,
+      "index": 2,
+      "players": [
+        "待抽签",
+        "待抽签"
+      ],
+      "status": "未开始",
+      "youtubeId": ""
+    },
+    {
+      "group": "D",
+      "round": 1,
+      "index": 3,
+      "players": [
+        "待抽签",
+        "待抽签"
+      ],
+      "status": "未开始",
+      "youtubeId": ""
+    }
+  ]
+}
